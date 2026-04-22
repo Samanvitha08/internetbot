@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="InternetBot Suite" parallel="classes" thread-count="2">
+   <listeners>
+    <listener class-name="com.automation.listeners.TestListener"/>
+</listeners>
+    <test name="All Tests">
+        <classes>
+            <class name="com.automation.tests.AuthenticationTests"/>
+            <class name="com.automation.tests.JavaScriptAlertsTests"/>
+            <class name="com.automation.tests.ElementsTests"/>
+            <class name="com.automation.tests.FileUploadTests"/>
+            <class name="com.automation.tests.DynamicLoadingTests"/>
+        </classes>
+    </test>
+</suite>
